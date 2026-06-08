@@ -22,6 +22,8 @@ The business generated **£19.0M in net revenue** from **48K orders** and **~5,9
 
 ## Northstar metrics
 
+![Executive overview dashboard](screenshots/executive.png)
+
 | Metric | Value | Why it matters |
 |---|---|---|
 | Net revenue | £19.0M | Overall scale of the business |
@@ -36,7 +38,7 @@ The business generated **£19.0M in net revenue** from **48K orders** and **~5,9
 
 ## Insights deep-dive
 
-Organised by the three dimensions that matter to the business: **returns, customers, and geography/product mix.**
+Organised by the dimensions that matter to the business: **returns, customers, geography, and product mix.**
 
 ### 1. Returns are the biggest fixable leak — 7.69%, ~£1.46M
 ![Revenue vs returns](screenshots/revenue_returns.png)
@@ -48,10 +50,15 @@ Net revenue after returns lands at **£17.55M**, meaning returns strip **~£1.46
 
 With ~5,900 active customers and **£3.2K average revenue per customer** over **~8 orders each**, the business looks healthy on average — but the **top 10 customers account for 16% of all revenue**. Losing even two or three of those accounts would create a visible revenue hole, so these relationships are a retention priority, not a given.
 
-### 3. Demand is heavily UK-dependent, and the range is long-tail
+### 3. Demand is heavily UK-dependent
 ![Geography](screenshots/geography.png)
 
-The **UK is 85% of revenue (£17.4M of £19.0M)** across 43 countries, with EIRE, Netherlands, Germany and France as distant secondary markets — a clear geographic concentration risk. On the product side, a classic **Pareto pattern** holds: 4,760 SKUs, top product just **1.65%**, so no single product carries the business and growth depends on managing the mix.
+The **UK is 85% of revenue (£17.4M of £19.0M)** across 43 countries, with EIRE, Netherlands, Germany and France as distant secondary markets — a clear geographic concentration risk.
+
+### 4. The product range is long-tail — no single hero SKU
+![Product performance](screenshots/product_performance.png)
+
+A classic **Pareto pattern** holds across the catalogue: **4,760 SKUs**, with the single best product accounting for just **1.65%** of revenue and the top 10 products together only ~9%. No one product carries the business, so growth depends on managing the *mix* and the cumulative Pareto leaders rather than betting on a single line.
 
 ---
 
